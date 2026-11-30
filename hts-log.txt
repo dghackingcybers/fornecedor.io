@@ -1,0 +1,77 @@
+HTTrack3.51-0 launched on Tue, 10 Nov 2026 17:52:38 at https://loja.infinitepay.io/terradagaroa_ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "pt_BR, en, *" https://loja.infinitepay.io/terradagaroa_ -O1 "C:\Meus Sites\RZ" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+17:53:52	Error: 	"Bad Request" (400) at link https://www.googletagmanager.com/gtm.js?id= (from https://loja.infinitepay.io/terradagaroa_)
+17:54:16	Warning: 	Permanent Redirect for https://loja.infinitepay.io/_/service_worker/
+17:54:16	Warning: 	File has moved from https://loja.infinitepay.io/_/service_worker/ to /_/service_worker
+17:54:17	Warning: 	Permanent Redirect for https://loja.infinitepay.io/chrome-extension://
+17:54:17	Warning: 	Redirect to a same-file alias, fetching real content: https://loja.infinitepay.io/chrome-extension:// -> https://loja.infinitepay.io/chrome-extension:/
+17:54:17	Warning: 	Warning moved treated for https://loja.infinitepay.io/chrome-extension:// (real one is https://loja.infinitepay.io/chrome-extension:/)
+17:54:17	Warning: 	Permanent Redirect for https://loja.infinitepay.io/moz-extension://
+17:54:17	Warning: 	Redirect to a same-file alias, fetching real content: https://loja.infinitepay.io/moz-extension:// -> https://loja.infinitepay.io/moz-extension:/
+17:54:17	Warning: 	Warning moved treated for https://loja.infinitepay.io/moz-extension:// (real one is https://loja.infinitepay.io/moz-extension:/)
+17:54:17	Warning: 	Permanent Redirect for https://loja.infinitepay.io/_next/
+17:54:17	Warning: 	File has moved from https://loja.infinitepay.io/_next/ to /_next
+17:54:21	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/consumers/passkey/fido2/session (from https://loja.infinitepay.io/_next/static/chunks/30cnm-plv0rxr.js)
+17:54:21	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/consumers/passkey/fido2/write_token (from https://loja.infinitepay.io/_next/static/chunks/30cnm-plv0rxr.js)
+17:54:22	Warning: 	Permanent Redirect for https://loja.infinitepay.io/ROOT/node_modules/next/dist/compiled/buffer/
+17:54:22	Warning: 	File has moved from https://loja.infinitepay.io/ROOT/node_modules/next/dist/compiled/buffer/ to /ROOT/node_modules/next/dist/compiled/buffer
+17:54:23	Error: 	"Forbidden" (403) at link https://loja.infinitepay.io/rive.d.ts (from https://loja.infinitepay.io/_next/static/chunks/2uly-iue6lakh.js)
+17:54:23	Error: 	"Forbidden" (403) at link https://loja.infinitepay.io/rive_advanced.mjs.d.ts (from https://loja.infinitepay.io/_next/static/chunks/2uly-iue6lakh.js)
+17:54:23	Error: 	"Forbidden" (403) at link https://loja.infinitepay.io/runtimeLoader.d.ts (from https://loja.infinitepay.io/_next/static/chunks/2uly-iue6lakh.js)
+17:54:24	Error: 	"Forbidden" (403) at link https://loja.infinitepay.io/cookies().set (from https://loja.infinitepay.io/_next/static/chunks/11-25xa-bvy72.js)
+17:54:24	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/static/chunks/static/chunks/2zyjaywxz4r-h.js (from https://loja.infinitepay.io/static/chunks/2zyjaywxz4r-h.js)
+17:54:24	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/static/chunks/static/chunks/3i446mu6e0cv8.js (from https://loja.infinitepay.io/static/chunks/2zyjaywxz4r-h.js)
+17:54:24	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/static/chunks/static/chunks/3g_i27k9dvbu6.js (from https://loja.infinitepay.io/static/chunks/2zyjaywxz4r-h.js)
+17:54:24	Error: 	"Not Found" (404) at link https://www.google.com/recaptcha/api2/ (from https://www.google.com/recaptcha/api.js?render=6LefvOEpAAAAAILn3PymsM184-txqcDLSl7uwmCF)
+17:54:25	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/terradagaroa_/static/chunks/2zyjaywxz4r-h.js (from https://loja.infinitepay.io/terradagaroa_/fut6472-kit-completo-com-case-personalizada)
+17:54:25	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/terradagaroa_/static/chunks/3i446mu6e0cv8.js (from https://loja.infinitepay.io/terradagaroa_/fut6472-kit-completo-com-case-personalizada)
+17:54:25	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/terradagaroa_/static/chunks/3g_i27k9dvbu6.js (from https://loja.infinitepay.io/terradagaroa_/fut6472-kit-completo-com-case-personalizada)
+17:54:27	Warning: 	Warning: store text/html without scan: C:/Meus Sites/RZ/loja.infinitepay.io/signals/iwl.html
+17:54:27	Warning: 	Warning: store text/html without scan: C:/Meus Sites/RZ/loja.infinitepay.io/signals/iwl0fc5.html
+17:54:28	Warning: 	Permanent Redirect for https://loja.infinitepay.io/chrome-extension:/
+17:54:28	Warning: 	File has moved from https://loja.infinitepay.io/chrome-extension:/ to /chrome-extension:
+17:54:28	Warning: 	Permanent Redirect for https://loja.infinitepay.io/moz-extension:/
+17:54:28	Warning: 	File has moved from https://loja.infinitepay.io/moz-extension:/ to /moz-extension:
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/v2/cards/static/chunks/2zyjaywxz4r-h.js (from https://loja.infinitepay.io/v2/cards/tokenize)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/v2/cards/static/chunks/3i446mu6e0cv8.js (from https://loja.infinitepay.io/v2/cards/tokenize)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/v2/cards/static/chunks/3g_i27k9dvbu6.js (from https://loja.infinitepay.io/v2/cards/tokenize)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/customer/social_commerce/static/chunks/2zyjaywxz4r-h.js (from https://loja.infinitepay.io/customer/social_commerce/orders)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/customer/social_commerce/static/chunks/3i446mu6e0cv8.js (from https://loja.infinitepay.io/customer/social_commerce/orders)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/customer/social_commerce/static/chunks/3g_i27k9dvbu6.js (from https://loja.infinitepay.io/customer/social_commerce/orders)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/public/checkout/static/chunks/2zyjaywxz4r-h.js (from https://loja.infinitepay.io/public/checkout/orders)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/public/checkout/static/chunks/3i446mu6e0cv8.js (from https://loja.infinitepay.io/public/checkout/orders)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/public/checkout/static/chunks/3g_i27k9dvbu6.js (from https://loja.infinitepay.io/public/checkout/orders)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/public/static/chunks/2zyjaywxz4r-h.js (from https://loja.infinitepay.io/public/bank_slip)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/public/static/chunks/3i446mu6e0cv8.js (from https://loja.infinitepay.io/public/bank_slip)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/public/static/chunks/3g_i27k9dvbu6.js (from https://loja.infinitepay.io/public/bank_slip)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/consumers/static/chunks/2zyjaywxz4r-h.js (from https://loja.infinitepay.io/consumers/identify)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/consumers/static/chunks/3i446mu6e0cv8.js (from https://loja.infinitepay.io/consumers/identify)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/consumers/static/chunks/3g_i27k9dvbu6.js (from https://loja.infinitepay.io/consumers/identify)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/shipments/static/chunks/2zyjaywxz4r-h.js (from https://loja.infinitepay.io/shipments/quote)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/shipments/static/chunks/3i446mu6e0cv8.js (from https://loja.infinitepay.io/shipments/quote)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/shipments/static/chunks/3g_i27k9dvbu6.js (from https://loja.infinitepay.io/shipments/quote)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/ROOT/node_modules/next/dist/compiled/buffer (from https://loja.infinitepay.io/ROOT/node_modules/next/dist/compiled/buffer/)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/assets/riv/static/chunks/2zyjaywxz4r-h.js (from https://loja.infinitepay.io/assets/riv/rive.wasm)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/assets/riv/static/chunks/3i446mu6e0cv8.js (from https://loja.infinitepay.io/assets/riv/rive.wasm)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/assets/riv/static/chunks/3g_i27k9dvbu6.js (from https://loja.infinitepay.io/assets/riv/rive.wasm)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/public/bookings/static/chunks/2zyjaywxz4r-h.js (from https://loja.infinitepay.io/public/bookings/reservation)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/public/bookings/static/chunks/3i446mu6e0cv8.js (from https://loja.infinitepay.io/public/bookings/reservation)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/public/bookings/static/chunks/3g_i27k9dvbu6.js (from https://loja.infinitepay.io/public/bookings/reservation)
+17:54:29	Error: 	"Not Found" (404) at link https://www.google.com/recaptcha/releases/0lEGiwO4Qwx5R9ArxUy0mBpf/recaptcha__pt-BR.js (from https://www.gstatic.com/recaptcha/releases/0lEGiwO4Qwx5R9ArxUy0mBpf/recaptcha__pt_br.js)
+17:54:29	Error: 	"Not Found" (404) at link https://connect.facebook.net/analytics.js (from https://loja.infinitepay.io/85tj/signals/config/)
+17:54:29	Info: 	Retry after error 500 (Internal Server Error) at link https://connect.facebook.net/en_US/gtm.js (from https://loja.infinitepay.io/85tj/signals/config/)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/_/static/chunks/2zyjaywxz4r-h.js (from https://loja.infinitepay.io/_/service_worker)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/_/static/chunks/3i446mu6e0cv8.js (from https://loja.infinitepay.io/_/service_worker)
+17:54:29	Error: 	"Not Found" (404) at link https://loja.infinitepay.io/_/static/chunks/3g_i27k9dvbu6.js (from https://loja.infinitepay.io/_/service_worker)
+17:54:29	Info: 	Retry after error 500 (Internal Server Error) at link https://connect.facebook.net/en_US/gtm.js (from https://loja.infinitepay.io/85tj/signals/config/)
+17:54:29	Error: 	"Internal Server Error" (500) after 2 retries at link https://connect.facebook.net/en_US/gtm.js (from https://loja.infinitepay.io/85tj/signals/config/)
+
+HTTrack Website Copier/3.51-0 mirror complete in 1 minutes 51 seconds : 220 links scanned, 164 files written (12637485 bytes overall) [4794280 bytes received at 43191 bytes/sec], 11761077 bytes transferred using HTTP compression in 180 files, ratio 23%, 14.6 requests per connection
+(45 errors, 18 warnings, 2 messages)
+(Some links above the start directory were not mirrored. Pass -B (--can-go-up-and-down) to mirror them.)

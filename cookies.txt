@@ -1,0 +1,4 @@
+# Netscape HTTP Cookie File
+# Written by HTTrack Website Copier
+#HttpOnly_.infinitepay.io	TRUE	/	TRUE	1794345798	__cf_bm	VIh4BBjt0ndLANEigY0vSrUGaDxGzVpp7IUMhEL5JpQ-1794343994.6560564-1.0.1.1-7J6N7z6G3L9YxlN.2_82k6Iak72BL8.ErVnrkX2CRrf9dx2t1JXyHXmYcpNUgyUfG_t1sNVMOd3WPhOChGhQGG3sBnBajLfby.0KEhGmDHZtqDOFlK0ZroGIBMznjHUi
+loja.infinitepay.io	FALSE	/	TRUE	0	x-navigation-id	wRSRgY5-u-E7
